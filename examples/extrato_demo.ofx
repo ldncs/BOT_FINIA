@@ -1,0 +1,36 @@
+OFXHEADER:100
+DATA:OFXSGML
+VERSION:102
+ENCODING:UTF-8
+<OFX>
+  <BANKMSGSRSV1>
+    <STMTTRNRS>
+      <STMTRS>
+        <CURDEF>BRL
+        <BANKTRANLIST>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20261201120000
+            <TRNAMT>-42.00
+            <FITID>DEMO-FITID-001
+            <MEMO>ALMOCO RESTAURANTE
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20261201183000
+            <TRNAMT>-65.90
+            <FITID>DEMO-FITID-002
+            <MEMO>SUPERMERCADO BAIRRO
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>CREDIT
+            <DTPOSTED>20261202090000
+            <TRNAMT>2000.00
+            <FITID>DEMO-FITID-003
+            <MEMO>SALARIO EMPRESA DEMO
+          </STMTTRN>
+        </BANKTRANLIST>
+      </STMTRS>
+    </STMTTRNRS>
+  </BANKMSGSRSV1>
+</OFX>
